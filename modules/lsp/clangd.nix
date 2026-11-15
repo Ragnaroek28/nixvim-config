@@ -19,7 +19,7 @@ _: {
           ]
           ++ (
             if pkgs.stdenv.hostPlatform.isDarwin then
-              "--query-driver=/Users/ragnaroek/.espressif/tools/xtensa-esp-elf/**/bin/xtensa-esp32-elf-g++"
+              [ "--query-driver=/Users/ragnaroek/.espressif/tools/xtensa-esp-elf/**/bin/xtensa-esp32-elf-g++" ]
             else
               [ ]
           );

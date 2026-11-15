@@ -45,12 +45,12 @@
           # lsp
           bashls
           clangd
-          # expert
           elixirls
           gopls
           htmlls
           jsonls
           nixd
+          tinymist
           pkl
           pylsp
           qmlls

@@ -23,6 +23,7 @@
             nix = [ "nixfmt" ];
             qml = [ "qmlformat" ];
             scss = [ "prettier" ];
+            typst = [ "typstyle" ];
             zig = [ "zig" ];
             zsh = [
               "shellcheck"
